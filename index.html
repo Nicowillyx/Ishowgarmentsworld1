@@ -114,22 +114,9 @@
     <section class="testimonials" id="testimonials">
       <div class="testimonials-content">
         <h2>What Our Clients Say</h2>
+
         <div class="testimonial-grid">
-          <div class="testimonial-box">
-            <p>"The outfit was PERFECT! Got so many compliments. Will definitely be coming back!"</p>
-            <h4>– Damilola J.</h4>
-          </div>
-          <div class="testimonial-box">
-            <p>"Professional service and beautiful craftsmanship. My native wear was flawless."</p>
-            <h4>– Chinedu I.</h4>
-          </div>
-          <div class="testimonial-box">
-            <p>"Every stitch told a story. ISHOW Garments brought my design to life."</p>
-            <h4>– Zainab K.</h4>
-          </div>
-          <div class="avg-box">
-            ★ Average Rating: <span id="avgRating">0.0</span> / 5
-          </div>
+          <!-- JS will fill dynamic testimonials here -->
         </div>
       </div>
     </section>
@@ -186,33 +173,47 @@
   <script src="script.js"></script>
 
   <script>
-    // Fetch average rating
-    fetch("https://ishow-feedback-backend-1.onrender.com/api/average-rating")
-    .then(res => res.json())
-    .then(data => {
-      document.getElementById("avgRating").textContent = data.average;
-    })
-    .catch(err => console.log("Error loading rating:", err));
-    
-    // Fetch random feedback
-    fetch("https://ishow-feedback-backend-1.onrender.com/api/random-feedback")
-    .then(res => res.json())
-    .then(data => {
-      const container = document.querySelector(".testimonial-grid");
-      
-      // Insert random feedback automatically
-      const newBox = document.createElement("div");
-      newBox.className = "testimonial-box";
-      newBox.innerHTML = `
-        <p>"${data.message}"</p>
-        <h4>– ${data.name}</h4>
-      `;
+    async function loadTestimonials() {
+      try {
+        const res = await fetch("https://ishow-feedback-backend-1.onrender.com/api/random-feedbacks?limit=3");
+        const data = await res.json();
 
-      // insert before avg rating box
-      const avgBox = document.querySelector(".avg-box");
-      container.insertBefore(newBox, avgBox);
-      })
-      .catch(err => console.log("Error loading feedback:", err));
+        if (!data.ok) return;
+
+        const grid = document.querySelector(".testimonial-grid");
+      
+        // Clear old static testimonials but keep the average rating box
+        grid.innerHTML = `
+          <div class="avg-box">
+            ★ Average Rating: <span id="avgRating">0.0</span> / 5
+          </div>
+        `//;
+
+        // Insert each real testimonial
+        data.rows.forEach(fb => {
+          const message = fb.message || "No feedback message provided.";
+          const name = fb.name || "Anonymous";
+          
+          grid.insertAdjacentHTML(
+            "afterbegin",
+            `
+            <div class="testimonial-box">
+              <p>"${message}"</p>
+              <h4>– ${name}</h4>
+            </div>
+            `
+          );
+        });
+
+        // Load average rating again (after replacing HTML)
+        loadAverage();
+
+      } catch (err) {
+        console.error("Error loading feedback:", err);
+      }
+    }
+
+    loadTestimonials();
   </script>
 
   </body>

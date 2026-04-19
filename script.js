@@ -116,3 +116,23 @@ const backToTop = document.getElementById("backToTop");
   backToTop.addEventListener("click", function () {
     window.scrollTo({ top: 0, behavior: "smooth" });
   });
+
+  async function loadAverage() {
+  try {
+    const res = await fetch("https://ishow-feedback-backend-1.onrender.com/api/average-rating");
+    const data = await res.json();
+
+    if (!data.ok || !data.average) {
+      console.error("Average rating missing:", data);
+      return;
+    }
+
+    // Convert "2.8" (string) → 2.8 (number)
+    const avg = parseFloat(data.average);
+
+    // Display it
+    document.getElementById("avgRating").textContent = avg.toFixed(1);
+  } catch (err) {
+    console.error("Error fetching average rating:", err);
+  }
+  }
