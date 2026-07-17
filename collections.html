@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections - ISHOW Garments World</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="Images/IshowLogo.png" type="image/png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-overlay" onclick="closeMenu()"></div>
+            <div class="logo">
+                <img src="Images/IshowLogo.png" alt="ISHOW Garments World logo">
+                <span>ISHOW <br> Garments World</span>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <div class="bars">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+                <span class="arrow">&lt;</span>
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="collections.html">Collections</a></li>
+                <li><a href="index.html#portfolio">Portfolio</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="collections-hero">
+            <h1>Ready-to-Wear Collection</h1>
+            <p>Shop our latest designs</p>
+        </section>
+
+        <section class="collections-grid">
+
+            <div class="product-card">
+                <img src="Images/product1.jpg" alt="">
+                <h3>Royal Senator Set</h3>
+                <p class="price">₦45,000</p>
+                <button onclick="orderOnWhatsApp('Royal Senator Set')">
+                    Order Now
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="Images/product2.jpg" alt="">
+                <h3>Classic Ankara Fit</h3>
+                <p class="price">₦30,000</p>
+                <button onclick="orderOnWhatsApp('Classic Ankara Fit')">
+                    Order Now
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <h2>Inspired to Sew Your Story?</h2>
+            <p>Let’s bring your next outfit to life</p>
+            <a href="index.html#contact" class="cta-footer-btn">Contact Us</a>
+        </div>
+        <p class="copyright">
+            &copy; 2026 ISHOW Garments World. All rights reserved.
+        </p>
+    </footer>
+
+    <button id="backToTop" title="Go to top">↑</button>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

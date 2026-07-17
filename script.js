@@ -36,6 +36,17 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   });
 });
 
+/* ========== Mobile Accordion Toggle ========== */
+const submenuToggle = document.querySelector('.submenu-toggle');
+const submenu = document.querySelector('.submenu');
+
+if (submenuToggle && submenu) {
+  submenuToggle.addEventListener('click', () => {
+    const isOpen = submenu.classList.toggle('open');
+    submenuToggle.setAttribute('aria-expanded', isOpen);
+  });
+}
+
 /* ==========================
    PORTFOLIO FILTER + SEARCH
 ========================== */
@@ -136,3 +147,10 @@ const backToTop = document.getElementById("backToTop");
     console.error("Error fetching average rating:", err);
   }
   }
+
+  function orderOnWhatsApp(productName) {
+  const phone = "234XXXXXXXXXX"; // replace with your number
+  const message = `Hello, I want to order ${productName}`;
+  const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+  window.open(url, "_blank");
+}

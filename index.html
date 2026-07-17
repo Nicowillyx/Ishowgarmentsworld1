@@ -1,13 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ishow Garments World</title>
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="Images/IshowLogo.png" type="image/png">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;500&display=swap"
+    rel="stylesheet">
 </head>
+
 <body>
   <header>
     <nav class="navbar">
@@ -29,6 +33,15 @@
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#services">Services</a></li>
+        <li class="has-submenu">
+          <button class="submenu-toggle" aria-expanded="false">
+            Collections
+            <span class="arrow-icon">▼</span>
+          </button>
+          <ul class="submenu">
+            <li><span class="coming-soon-item"><small>Coming Soon</small></span></li>
+          </ul>
+        </li>
         <li><a href="#portfolio">Portfolio</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -43,8 +56,10 @@
 
     <section class="hero">
       <h1>Tailored To Perfection For Him/Her</h1>
-      <p>From timeless traditional wear to modern luxury,<br> we tailor each piece with purpose and precision.<br> For every big day-or-everyday-we stitch your story into style,<br> one perfect fit at a time.</p>
-      <button onclick="document.getElementById('portfolio').scrollIntoView({ behavior: 'smooth' });">🧵 Explore Styles</button>
+      <p>From timeless traditional wear to modern luxury,<br> we tailor each piece with purpose and precision.<br> For
+        every big day-or-everyday-we stitch your story into style,<br> one perfect fit at a time.</p>
+      <button onclick="document.getElementById('portfolio').scrollIntoView({ behavior: 'smooth' });">🧵 Explore
+        Styles</button>
     </section>
 
     <section class="about" id="about">
@@ -52,8 +67,11 @@
         <h2>About Us</h2>
         <div class="about-grid">
           <div class="about-text">
-            <p><strong>ISHOW Garments World</strong> is a fashion brand where elegance meets craftsmanship. Founded with a passion for tailoring and excellence, we specialize in bespoke garments tailored to fit your unique style.</p>
-            <p>With years of experience and an eye for detail, we blend tradition with modern fashion, offering high-quality clothing that speaks class and confidence.</p>
+            <p><strong>ISHOW Garments World</strong> is a fashion brand where elegance meets craftsmanship. Founded with
+              a passion for tailoring and excellence, we specialize in bespoke garments tailored to fit your unique
+              style.</p>
+            <p>With years of experience and an eye for detail, we blend tradition with modern fashion, offering
+              high-quality clothing that speaks class and confidence.</p>
             <p>From everyday wear to special events, we stitch dreams to reality.</p>
           </div>
           <div class="about-image">
@@ -82,12 +100,13 @@
         </div>
       </div>
     </section>
-    
+
     <section class="portfolio-preview" id="portfolio">
       <div class="portfolio-content">
         <h2>Our Work Speaks Elegance</h2>
-        <p class="portfolio-tagline">Explore a gallery of styles stitched to perfection for every taste and occasion.</p>
-    
+        <p class="portfolio-tagline">Explore a gallery of styles stitched to perfection for every taste and occasion.
+        </p>
+
         <div class="portfolio-grid">
           <div class="portfolio-card">
             <img src="Images/Asooke agbada .jpg" loading="lazy" alt="Agbada design">
@@ -118,6 +137,9 @@
         <div class="testimonial-grid">
           <!-- JS will fill dynamic testimonials here -->
         </div>
+        <div class="avg-box">
+          ★ Average Rating: <span id="avgRating">0.0</span> / 5
+        </div>
       </div>
     </section>
 
@@ -129,12 +151,14 @@
           <div class="contact-info">
             <p><strong>Phone:</strong> +234 803 716 2364, +234 708 663 0193</p>
             <p><strong>WhatsApp:</strong> <a href="https://wa.me/2349025000264" target="_blank">Chat with us</a></p>
-            <p><strong>Instagram:</strong> <a href="https://www.instagram.com/ishowgarmentsworld" target="_blank">@ishowgarmentsworld</a></p>
+            <p><strong>Instagram:</strong> <a href="https://www.instagram.com/ishowgarmentsworld"
+                target="_blank">@ishowgarmentsworld</a></p>
             <p><strong>Email:</strong> ishowgarmentsworld@yahoo.com</p>
             <p><strong>Address:</strong> 2 Census Close, Off Babs-Animashaun, Surulere, Lagos, NG</p>
           </div>
 
-          <form action="https://formsubmit.co/ishowgarmentsworld@yahoo.com" method="POST" class="contact-form" id="contactForm">
+          <form action="https://formsubmit.co/ishowgarmentsworld@yahoo.com" method="POST" class="contact-form"
+            id="contactForm">
             <input type="text" name="name" placeholder="Your Name" required>
             <input type="email" name="email" placeholder="Your Email" required>
             <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
@@ -146,12 +170,12 @@
             <p class="success-message" id="successMessage">Thanks! We’ll be in touch shortly.</p>
           </form>
         </div>
-        
+
         <div class="map-container">
           <iframe
-           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.2544233727913!2d3.3491507999999994!3d6.489433099999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b8c0f7cfb3d97%3A0x5c46b3afe7aeae7d!2s2%20Census%20Cl%2C%20Surulere%2C%20Lagos%20101241%2C%20Lagos!5e0!3m2!1sen!2sng!4v1751066648302!5m2!1sen!2sng"
-           width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-           referrerpolicy="no-referrer-when-downgrade"></iframe>
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.2544233727913!2d3.3491507999999994!3d6.489433099999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b8c0f7cfb3d97%3A0x5c46b3afe7aeae7d!2s2%20Census%20Cl%2C%20Surulere%2C%20Lagos%20101241%2C%20Lagos!5e0!3m2!1sen!2sng!4v1751066648302!5m2!1sen!2sng"
+            width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
       </div>
     </section>
@@ -164,7 +188,7 @@
       <a href="#contact" class="cta-footer-btn">Get in Touch</a>
     </div>
     <p class="copyright">
-      &copy; 2025 ISHOW Garments World. All rights reserved.
+      &copy; 2026 ISHOW Garments World. All rights reserved.
     </p>
   </footer>
 
@@ -173,6 +197,54 @@
   <script src="script.js"></script>
 
   <script>
+    async function loadTestimonials() {
+      const grid = document.querySelector(".testimonial-grid");
+
+      // 🔄 Show loading spinner first
+      grid.innerHTML = `
+    <div class="loading">
+      <div class="spinner"></div>
+      <p>Loading reviews...</p>
+    </div>
+  `;
+
+      try {
+        const res = await fetch("https://ishow-feedback-backend-1.onrender.com/api/random-feedbacks?limit=3");
+        const data = await res.json();
+
+        if (!data.ok) throw new Error("Failed to load");
+
+        // Replace spinner with real content
+        grid.innerHTML = "";
+
+        data.rows.forEach(fb => {
+          const message = fb.message || "No feedback message provided.";
+          const name = fb.name || "Anonymous";
+
+          grid.insertAdjacentHTML(
+            "beforeend",
+            `
+        <div class="testimonial-box">
+          <p>"${message}"</p>
+          <h4>– ${name}</h4>
+        </div>
+        `
+          );
+        });
+
+        loadAverage();
+
+      } catch (err) {
+        console.error("Error loading feedback:", err);
+
+        grid.innerHTML = "<p>Customer reviews coming soon...</p>";
+      }
+    }
+
+    loadTestimonials();
+  </script>
+
+  <!-- <script>
     async function loadTestimonials() {
       try {
         const res = await fetch("https://ishow-feedback-backend-1.onrender.com/api/random-feedbacks?limit=3");
@@ -210,11 +282,17 @@
 
       } catch (err) {
         console.error("Error loading feedback:", err);
+
+        const grid = document.querySelector(".testimonial-grid");
+        if (grid) {
+          grid.innerHTML = "<p>Customer reviews coming soon...</p>";
+        }
       }
     }
 
     loadTestimonials();
-  </script>
+  </script> -->
 
-  </body>
+</body>
+
 </html>
