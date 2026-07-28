@@ -175,7 +175,7 @@
   <script>
     async function loadTestimonials() {
       try {
-        const res = await fetch("https://ishow-feedback-backend-1.onrender.com/api/random-feedbacks?limit=3");
+        const res = await fetch("https://ishow-feedback-backend.vercel.app/api/random-feedbacks?limit=3");
         const data = await res.json();
 
         if (!data.ok) return;
