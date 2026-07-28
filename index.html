@@ -209,7 +209,7 @@
   `;
 
       try {
-        const res = await fetch("https://ishow-feedback-backend-1.onrender.com/api/random-feedbacks?limit=3");
+        const res = await fetch("https://ishow-feedback-backend-1.onrender.com/api/random-feedbacks?limit=3");//B4 production, change tohttps://ishow-feedback-backend.vercel.app/...
         const data = await res.json();
 
         if (!data.ok) throw new Error("Failed to load");

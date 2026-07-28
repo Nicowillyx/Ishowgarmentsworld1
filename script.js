@@ -130,7 +130,7 @@ const backToTop = document.getElementById("backToTop");
 
   async function loadAverage() {
   try {
-    const res = await fetch("https://ishow-feedback-backend-1.onrender.com/api/average-rating");
+    const res = await fetch("https://ishow-feedback-backend-1.onrender.com/api/average-rating");//B4 production, change tohttps://ishow-feedback-backend.vercel.app/...
     const data = await res.json();
 
     if (!data.ok || !data.average) {
